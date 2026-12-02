@@ -13,8 +13,8 @@ it resolves)*: assume X, ask the user, or flag as a gap.
    attention budget, and what do they expect from this communication?
 3. **Knowledge model.** Answer six questions about the reader: what they **need** / **don't need**
    / **want** / **don't want** to know, what they **already know**, and what you **might be falsely
-   assuming** they know. The last cell is highest-value: assumed context causes "wait, what?" and
-   rework. Never skip it, even for a short output.
+   assuming** they know. The last question is highest-value: assumed context causes "wait, what?"
+   and rework. Never skip it, even for a short output.
 
    **Language and jargon.** Avoid context-specific terms (labels, abbreviations, coined phrases,
    tools, domain jargon) without evidence the reader is comfortable with them. Judge what the
@@ -26,9 +26,9 @@ it resolves)*: assume X, ask the user, or flag as a gap.
 
    Watch also for familiar, loaded words central to your point (such as "quality", "simple", or
    "being in control") whose meaning readers carry from lived experience rather than a dictionary.
-   Where a label could evoke the wrong picture, note what you mean and what you do **not** mean by
-   it, grounded in concrete experience so the reader recognises the thing itself rather than
-   projecting their own association.
+   Where a label could evoke the wrong picture, note what you mean (and what you do **not** mean,
+   where a plausible misunderstanding remains), grounded in concrete experience so the reader
+   recognises the thing itself rather than projecting their own association.
 4. **Source meaning that must be preserved.** Whenever the communication describes, rewrites, or
    summarises source material, identify the relevant evidence sources and list every key point that
    must survive, for example: asks and their order; stated priorities and their order; ordered
@@ -61,13 +61,13 @@ it resolves)*: assume X, ask the user, or flag as a gap.
 
 Verify every stopping condition before drafting. Revise the brief if any fail:
 
-- [ ] every item is answered or explicitly parked with how it resolves;
-- [ ] "might be falsely assuming" is answered (or its absence justified) and names the terms to
-      introduce or avoid;
-- [ ] the source-meaning list exists whenever there is source material;
-- [ ] the decision on whether a full `/comms-review` is justified is written down (with the
-      invocation reminder when yes and no review is already active, or a note that review is
-      underway when called from an active `/comms-review`);
-- [ ] applicable style conventions and skills are named;
-- [ ] the brief introduces no information unjustified by the sources;
-- [ ] the brief stays separate from everything returned to the reader.
+1. every item is answered or explicitly parked with how it resolves;
+2. "might be falsely assuming" is answered (or its absence justified) and names the terms to
+   introduce or avoid;
+3. the source-meaning list exists whenever there is source material;
+4. the decision on whether a full `/comms-review` is justified is written down (with the invocation
+   reminder when yes and no review is already active, or a note that review is underway when called
+   from an active `/comms-review`);
+5. applicable style conventions and skills are named;
+6. the brief introduces no information unjustified by the sources;
+7. the brief stays separate from everything returned to the reader.

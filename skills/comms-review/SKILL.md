@@ -11,9 +11,9 @@ description: >-
 Communication exists to be understood so both parties can achieve their goals together. Review
 thoroughly and iteratively fix every defect you can find before sending.
 
-This skill focuses on defects in **content**, not primarily style. It does not override house style
-conventions: apply both these content rubrics and any applicable house style conventions (including
-those named in the brief).
+This skill focuses on defects in **content** and clarity rather than house style. It does not
+override house style conventions: apply both these content rubrics and any applicable house style
+conventions (including those named in the brief).
 
 **Above all, make the communication achieve its objective. Every rubric below serves that goal;
 none is an end in itself.**

@@ -9,12 +9,12 @@ is less effective than independent review, but better than nothing.
 Use a **fresh** agent for each round, with no memory of earlier rounds. Include **only** these five
 inputs in its prompt:
 
-- the target reader and their situation, including attention budget;
-- what the reader knows, limited to the terms the brief's knowledge model accepted (the brief
-  already weighed reader usage, task context, and role knowledge; do not add unaccepted terms);
-- the objective;
-- the complete delivery as the reader will see it, including the chat handoff;
-- the question and answer format below.
+1. the target reader and their situation, including attention budget;
+2. what the reader knows, limited to the terms the brief's knowledge model accepted (the brief
+   already weighed reader usage, task context, and role knowledge; do not add unaccepted terms);
+3. the objective;
+4. the complete delivery as the reader will see it, including the chat handoff;
+5. the question and answer format below.
 
 Never send the rubric, the brief, working notes, or unevidenced knowledge claims.
 

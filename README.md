@@ -8,15 +8,16 @@ than any others:
 - **Wrong reader or objective.** The text covers what the agent did and skips what the reader
   needs to understand or decide.
 - **The agent's private dialect and loose wording.** Coined labels, bare ticket numbers and paths,
-  process narration, task-shaped titles, decorative flourish, and words that express the wrong
+  process narration, task-shaped titles, decorative flourish, words that express the wrong
   meaning, modifiers with unclear referents, and analogies that misstate a relationship.
 - **Falsehood.** Claims inferred from the plan or from memory instead of from the thing being
   described, and source meaning that drifts in a rewrite: a dropped ask, a reordered priority, a
   contradiction silently resolved.
 
 Effective Comms is a pack of three skills that help agents write for their reader, preserve source
-meaning, and catch misleading or confusing content before delivery. It fixes the content of a
-communication, not its style, and it works alongside any house style you already apply.
+meaning, and catch misleading or confusing content before delivery. It focuses on the content and
+clarity of a communication rather than house style, and it works alongside any house style you
+already apply.
 
 > **Status: alpha.** Expect rough edges. Please report confusing behavior or missed communication
 > failures through [GitHub issues](#feedback).

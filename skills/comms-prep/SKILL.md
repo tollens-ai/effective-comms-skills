@@ -33,30 +33,27 @@ longer adequate.
 lines answered in seconds: who reads this and when · what you know that they don't · what they
 must understand · what would mislead them.
 
-For a routine, low-stakes reply, answer those four questions directly, draft (or check the draft),
-and self-review for objective, reader understanding, and source meaning. Neither a written brief
-nor `/comms-review` is required on this path. A reply is low-stakes when a misunderstanding would
-be cheap to correct in the next exchange: the same test of objective, audience, and cost of
-failure used below to decide whether full review is justified. Shortness alone does not make a
-message low-stakes: a short message that reaches a wide audience, fixes a decision, or will be
-reused is not on this path. Continue below for substantive or consequential communications.
+For a one-line acknowledgement or direct yes/no answer, write it directly; no gate is due. For a
+routine, low-stakes reply, answer those four questions directly, draft (or check the draft), and
+self-review for objective, reader understanding, and source meaning. Neither a written brief nor
+`/comms-review` is required on this path. A reply is low-stakes when a misunderstanding would be
+cheap to correct in the next exchange: the same test of objective, audience, and cost of failure
+used below to decide whether full review is justified. Shortness alone does not make a message
+low-stakes: a short message that reaches a wide audience, fixes a decision, or will be reused is
+not on this path. Continue below for substantive or consequential communications.
 
 **Authoring boundary.** Generally run this skill once the substance is worked out and immediately
 before drafting. If the requested work is itself writing, that boundary is the start of drafting.
 If underlying work must happen first, finish that work before preparing; foreseeing that a report
 will follow does not move the boundary to task start.
 
-**Retroactive use.** If a draft already exists without an adequate brief, prepare the brief from
-the draft's intended purpose rather than copying assumptions from its text. Return the brief and
-draft to the caller: if `/comms-review` is active, resume the calling phase with its round count
-intact; otherwise let the router or author act on the review decision once.
+**Retroactive use.** If a draft already exists without an adequate brief, prepare the brief in
+section 2 below from the draft's intended purpose rather than copying assumptions from its text.
 
-**Where it lives.** The brief is an artifact, not a thought: keep it in scratch space outside the
-returned workspace, in context, or as a brief chat summary when appropriate, available alongside
-the draft for `/comms-review`. If you have no writable scratch space outside the returned
-workspace, hold the brief in context rather than creating note files inside the workspace you will
-return. Keep it outside the reader-facing communication and never include it in workspace files
-delivered to the audience.
+**Where it lives.** Keep the brief in scratch space outside the returned workspace, or in context
+if you have no external scratch space, available alongside the draft for `/comms-review`. Never
+write working note files into the workspace returned to the reader or include the brief in the
+delivered communication.
 
 ## 2. Write the communications brief
 
@@ -98,10 +95,11 @@ what you mean, use established idioms only in their established sense, make clea
 modifier refers to as the reader reads it, and avoid mannered prose. Use metaphors or analogies
 only when they clarify the point for the reader and accurately map the relationship they rely on.
 
-Words themselves carry no feelings: when the experience behind a point matters to the objective,
-give concrete details the reader can recognise. Where a central loaded or experiential word (such
-as "quality" or "being in control") could otherwise be taken in a materially different sense by
-this reader, ground it in concrete experience and state what you do **not** mean as well as what
-you mean. Use contrasts ("X, not Y") only when the negated side changes what the reader
-understands or does (for example, clearing up a plausible misconception or stating an explicit
-exclusion); cut decorative negations added only for cadence.
+Naming a feeling or value does not transmit it: when the experience behind a point matters to the
+objective, give concrete details the reader can recognise. Where a central loaded or experiential
+word (such as "quality" or "being in control") could otherwise be taken in a materially different
+sense by this reader, ground it in concrete experience, and where a plausible misunderstanding
+remains, state what you do **not** mean as well as what you mean. Use contrasts ("X, not Y") only
+when the negated side changes what the reader understands or does (for example, clearing up a
+plausible misconception or stating an explicit exclusion); cut decorative negations added only for
+cadence.
