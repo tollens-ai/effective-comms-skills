@@ -7,8 +7,9 @@ than any others:
 
 - **Wrong reader or objective.** The text covers what the agent did and skips what the reader
   needs to understand or decide.
-- **The agent's private dialect.** Coined labels, bare ticket numbers and paths, process
-  narration, task-shaped titles, and metaphors that stand in for plain statements.
+- **The agent's private dialect and loose wording.** Coined labels, bare ticket numbers and paths,
+  process narration, task-shaped titles, decorative flourish, and words that express the wrong
+  meaning, modifiers with unclear referents, and analogies that misstate a relationship.
 - **Falsehood.** Claims inferred from the plan or from memory instead of from the thing being
   described, and source meaning that drifts in a rewrite: a dropped ask, a reordered priority, a
   contradiction silently resolved.
@@ -46,7 +47,7 @@ conventions and skills that apply. A small artifact may
 need four lines answered in seconds. A document needs a page. The brief is reused across replies
 while the conversation and objective stay the same.
 
-The agent drafts from the brief, saying what it means in literal phrases.
+The agent drafts from the brief, saying what it means plainly and precisely.
 
 The agent reads the whole delivery as the reader will see it, including titles,
 headings, and the chat message that accompanies a file, and fixes what it can see against these
@@ -55,7 +56,9 @@ checks:
 - *Trustworthy:* every claim about a source comes from inspecting that source now; uncertainty
   is stated where it limits a claim.
 - *In the reader's language:* names lead and coordinates support; terms are ones the reader can
-  use or are introduced in their words; literal phrases are used where they exist.
+  use or are introduced in their words; phrasing is direct rather than decorative; words carry
+  their intended meanings, modifiers make clear what they refer to, and comparisons preserve the
+  relationships they invoke.
 - *The right content:* self-standing, no rejected ideas, no process history, fit for the
   objective, opening with the main point and why it matters to the reader, every clause necessary.
 - *Shaped for consumption:* the next action is easy to find, each list holds one kind of thing,

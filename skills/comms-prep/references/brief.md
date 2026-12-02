@@ -1,69 +1,73 @@
 # Write the communications brief
 
-Write a short brief. Go step by step and answer every line. Each line is answered or explicitly
-marked *unknown — and how it resolves* (assume X / ask the user / flag as a gap).
+Write a short brief, working step by step. Answer every item below, or mark it *unknown (and how
+it resolves)*: assume X, ask the user, or flag as a gap.
 
-1. **Objective.** What is this for — for example, explain, convince, surface risk, or get a
-   decision? What should change for the reader if the communication succeeds? For technical comms,
-   the objective might be: *help the reader understand the key points well enough to surface
-   genuine confusion, objections, and risks.* Describe the deliverable: for example a chat reply,
-   a single document, a document plus a short handoff. When the request is to improve an existing
-   communication, the deliverable is the improved communication itself, not just findings about
-   it.
-2. **Audience & context.** Who reads it? More than one reader? Are they friendly or critical? Under
-   what attention budget? What are their expectations for this communication?
-3. **Knowledge model** — six key questions about the audience: what they **need** / **don't need**
+1. **Objective.** What is this for (e.g., explain, convince, surface risk, or get a decision)? What
+   should change for the reader if it succeeds? (For technical comms, a useful objective is often:
+   *help the reader understand the key points well enough to surface genuine confusion, objections,
+   and risks.*) Name the deliverable: e.g., chat reply, single document, or document plus short
+   handoff. When asked to improve an existing communication, the deliverable is the improved
+   communication itself, not just findings about it.
+2. **Audience & context.** Who reads it? One reader or several? Friendly or critical? What is their
+   attention budget, and what do they expect from this communication?
+3. **Knowledge model.** Answer six questions about the reader: what they **need** / **don't need**
    / **want** / **don't want** to know, what they **already know**, and what you **might be falsely
-   assuming** they know. The last cell is highest-value — a failure of assumed context results in
-   "wait, what?" and repeated effort. Never skip it, even for a short output.
+   assuming** they know. The last cell is highest-value: assumed context causes "wait, what?" and
+   rework. Never skip it, even for a short output.
 
-   **Language and jargon.** The communication must avoid context-specific terms (labels,
-   abbreviations, coined phrases, tools, or domain jargon) that you don't have evidence the user is
-   comfortable with. This part of the prep must determine what that looks like. You need to use
-   your judgement on what terminology the audience is confident with and what needs to be
-   rephrased. If they've used the term themselves, that is strong evidence. Having read the term
-   recently, or it being ordinary knowledge for their role, could also be evidence, but is not a
-   guarantee of knowledge. Highlight specific classes of terms (e.g. section headings and
-   abbreviations) to avoid. A term that is unfamiliar to the user should be defined in the
-   communication at its first use if it's helpful for communicating the objective; otherwise try
-   to avoid unfamiliar terms.
-4. **Source meaning that must be preserved.** When the communication describes, rewrites, or
-   summarises source material, list the key points that must be preserved in the rewrite: for
-   example ordered procedures, instructions, and checklists; numerical or factual information;
-   distinctions the source draws, such as who owns what or which system does which job; conflicts,
-   contradictions, and uncertainties in the source; explicit exclusions; and the requested scope,
-   so a writing task stays a writing task. This list is what the review rechecks after every
-   revision.
+   **Language and jargon.** Avoid context-specific terms (labels, abbreviations, coined phrases,
+   tools, domain jargon) without evidence the reader is comfortable with them. Judge what the
+   reader can use and what to rephrase: having used the term themselves is strong evidence; having
+   read it recently or it being ordinary knowledge for their role is supporting evidence, not a
+   guarantee. Name specific classes of terms (e.g., internal section headings, abbreviations) to
+   avoid. If an unfamiliar term helps the objective, define it in the reader's words at first use;
+   otherwise avoid it.
+
+   Watch also for familiar, loaded words central to your point (such as "quality", "simple", or
+   "being in control") whose meaning readers carry from lived experience rather than a dictionary.
+   Where a label could evoke the wrong picture, note what you mean and what you do **not** mean by
+   it, grounded in concrete experience so the reader recognises the thing itself rather than
+   projecting their own association.
+4. **Source meaning that must be preserved.** Whenever the communication describes, rewrites, or
+   summarises source material, identify the relevant evidence sources and list every key point that
+   must survive, for example: asks and their order; stated priorities and their order; ordered
+   procedures, instructions, and checklists; numerical and factual data; distinctions the source
+   draws (who owns what, which system does which job); conflicts, contradictions, and uncertainties
+   in the source; explicit exclusions; and the requested scope (so a writing task stays a writing
+   task). Keep the source references with this list so `/comms-review` can verify claims and
+   recheck preserved meaning after every revision.
 5. **Form factor and structure.**
 
-   - **Form factor.** What's the right form factor for this communication? Short message,
-     checklist, multi-section document, multiple documents? Consider all text the reader will
-     see (title, subject line, headings, captions, labels, commit messages) and whether any of
-     these have separate objectives or audiences. If communication *about* this communication
-     is required — for example, surfacing issues, uncertainties, or decisions — plan where it
-     will go. Working notes stay outside the communication and need not persist after the
-     review unless the user explicitly asks for a record.
+   - **Form factor.** Choose the right form: short message, checklist, multi-section document, or
+     multiple documents. Account for all text the reader will see (title, subject line, headings,
+     captions, labels, commit messages) and whether any have separate objectives or audiences. If
+     communication *about* this communication is needed (surfacing issues, uncertainties, or open
+     decisions), plan where it goes. Working notes stay outside the communication and need not
+     persist after review unless explicitly requested.
    - **Why and bottom line up front.** Open with the main answer, finding, recommendation, or ask
-     and why it matters to the reader, then give supporting explanation and evidence in the
-     order they need it. This applies to informational updates too; use another order when the
+     and why it matters to the reader, then give supporting explanation and evidence in the order
+     they need it. This applies to informational updates too; use another order only when the
      audience or objective calls for it.
-   - **Detailed structure.** For a complex, multi-section or multi-document communication,
-     read [Structure plan](structure.md) before drafting prose.
+   - **Detailed structure.** For a complex, multi-section, or multi-document communication, read
+     [Structure plan](structure.md) before drafting prose.
 
-6. **Style and conventions.** Which house style conventions, writing skills, and instructions in
-   your prompts or project files apply to this communication? Find them before writing and name
-   them here, so the draft follows them and the review checks against them.
+6. **Style and conventions.** Identify which house style conventions, writing skills, and prompt or
+   project instructions apply, including any house-style bans on LLM stylistic or punctuation tells
+   (such as a ban on em dashes). Find and name them before drafting so the draft follows them and
+   review checks against them.
 
 ## Check before drafting
 
-Verify the following stopping conditions before continuing. Go back and review or redo if
-necessary to ensure a good-quality communication brief.
+Verify every stopping condition before drafting. Revise the brief if any fail:
 
-- [ ] every line of the brief is answered or explicitly parked with how it resolves;
-- [ ] the "falsely assuming" question has been answered or its absence justified, and it names
-      the terms you will introduce or avoid;
+- [ ] every item is answered or explicitly parked with how it resolves;
+- [ ] "might be falsely assuming" is answered (or its absence justified) and names the terms to
+      introduce or avoid;
 - [ ] the source-meaning list exists whenever there is source material;
-- [ ] the decision on whether a full `/comms-review` is justified is written down;
-- [ ] the applicable style conventions and skills are named;
-- [ ] the brief introduced no new information that is not justified from the sources; and
-- [ ] the brief stays separate from anything you will return to the reader.
+- [ ] the decision on whether a full `/comms-review` is justified is written down (with the
+      invocation reminder when yes and no review is already active, or a note that review is
+      underway when called from an active `/comms-review`);
+- [ ] applicable style conventions and skills are named;
+- [ ] the brief introduces no information unjustified by the sources;
+- [ ] the brief stays separate from everything returned to the reader.

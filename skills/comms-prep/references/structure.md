@@ -1,34 +1,33 @@
 # Structure plan for multi-section and long documents
 
-For a multi-section or multi-document communication, write and review the plan first: ordered and
-nested headings or titles, bullet points, and one line or a few bullet points naming each section's
-objective. Self-review the plan against the high-level objective and audience before continuing.
-The following rubrics are guidance, not an exhaustive list — use your judgement to achieve the
-best plan before drafting prose.
+For a multi-section or multi-document communication, write and review the structure plan before
+drafting prose: ordered, nested headings or titles with a line or short bullets naming each
+section's objective and main topics. Self-review the plan against the high-level objective and
+audience before continuing. The rubrics below are guidance, not an exhaustive list; apply
+judgement.
 
-**Rubrics for categorising section headings**
+**Rubrics for section headings**
 
-- Each level's children partition their parent along some clear axis — for example, domain, phase,
-  view, work-item type, or audience. If the axis cannot be named in a phrase, this nesting level may
-  mix unlike things and cause confusion.
-- Generate each axis's "missing siblings" — things the audience might reasonably expect at that
-  level. If that produces sections you do not intend to write, the axis may be miscategorised or
-  mislabelled.
-- Sibling headings are the same "kind of thing." For the drafting agent's convenience, annotate
-  this in the plan.
-- Each piece of content you want to write has one clear home. Pressure to duplicate a fact is a
-  structure signal.
-- Each likely reader question routes to one obvious heading.
-- Uncertainty, limitations, unresolved issues, and open decisions have an explicit home appropriate
-  to their importance rather than being scattered or buried.
-- The order follows the reader's path through the subject, not the author's path through the
+- The subheadings under each parent heading partition it along one clear axis (e.g., domain, phase,
+  view, work-item type, or audience). If you cannot name the axis in a phrase, those subheadings
+  likely mix unlike things.
+- Check for "missing siblings": other subheadings the audience would reasonably expect under the
+  same parent heading along that axis. If that surfaces sections you do not intend to write, the
+  grouping axis or parent heading may be miscategorised or mislabelled.
+- Sibling headings are the same kind of thing; annotate that kind in the plan to guide drafting.
+- Every piece of content has one clear home. Pressure to duplicate a fact is a structure signal;
+  check whether the sections overlap before repeating it.
+- Every likely reader question routes to one obvious heading.
+- Uncertainty, limitations, unresolved issues, and open decisions have an explicit home
+  proportionate to their importance rather than being scattered or buried.
+- Section order follows the reader's path through the subject, not the author's path through the
   sources.
 
-Combining sources can be where structural issues appear: a document assembled in encounter order
-can read as a pile of good content in a random structure.
+Combining multiple sources is where structural flaws commonly appear: assembling material in
+encounter order produces a pile of good content in an arbitrary sequence.
 
-For a long document — substantially more than a page — the structure plan is itself a reviewable
-artifact. Review its headings and topic bullets against the communications brief before drafting,
-the way a software design is reviewed before code. The outline is the cheapest version of the
-document, so a structural bug found there costs a bullet edit instead of a rewrite. A structural
-revision retriggers this gate: edit and re-review the plan before changing the prose.
+For a long document (substantially more than a page), treat the structure plan as a reviewable
+artifact. Review its headings and topic bullets against the brief before drafting prose, the way a
+software design is reviewed before code: a structural bug found in the outline costs a bullet edit
+instead of a rewrite. Any structural revision retriggers this gate: edit and re-review the plan
+before changing prose.
