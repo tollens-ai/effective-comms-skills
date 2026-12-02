@@ -3,13 +3,18 @@
 ## 0.6.0 — 2026-12-02
 
 - Add `C17` (*Precise words, modifiers, and analogies*) under *In the reader's language*, plus
-  matching brief and drafting guidance in `comms-prep`, to catch near-synonyms that shift the
-  meaning, unclear modifiers, ungrounded loaded words, and analogies that do not hold up.
+  matching brief and drafting guidance in `comms-prep`, to catch near-synonyms and logical
+  connectors that shift the meaning, unclear modifiers, ungrounded loaded words, and analogies that
+  do not hold up.
 - Refine `C16` (*Direct statement*) so metaphors and idioms are welcome when they make the point
   clearer, while decorative filler is cut.
 - Clarify `C15` (*Every clause is necessary*) and `comms-prep` drafting guidance to cut empty
-  "X, not Y" contrasts added only for rhythm, while keeping contrasts whose negated side clears up
-  a real misunderstanding or states an explicit exclusion.
+  "X, not Y" contrasts, defensive lines arguing against unraised objections, and vacuous modifiers,
+  keeping contrasts or disclaimers only when they clear up a real misunderstanding or state an
+  explicit exclusion.
+- Flag domain-collision acronyms (such as "RAG" to AI readers) and unshared starting premises in
+  `brief.md` and `C12`, and extend `content-checks.md`'s review scope to inspect rendered diagrams
+  and check companion files/examples together for contradictions.
 - Remove em dashes across the skill files so they do not prime em-dash punctuation, and prompt
   brief authors to check for house-style wording and punctuation rules (such as banning em dashes).
 - Fix working-state, routing, and review-loop edge cases: hold briefs and review notes in context

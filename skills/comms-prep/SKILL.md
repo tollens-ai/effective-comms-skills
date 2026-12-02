@@ -107,7 +107,7 @@ When a central word carries personal or varied associations (such as "simple", "
 "reliable", or "autonomous") and the reader could easily picture something different from what
 you mean, ground it in a concrete example or observable behavior. If a plausible misunderstanding
 still remains, say plainly what you do not mean. At the same time, cut empty "X, not Y" contrasts
-added only for rhythm; keep a contrast only when the negated side clears up a real
-misunderstanding or states an explicit exclusion.
+and defensive lines arguing against objections nobody raised; keep a contrast or disclaimer only
+when it clears up a real misunderstanding or states an explicit exclusion.
 
 Follow the style conventions and skills the brief names.

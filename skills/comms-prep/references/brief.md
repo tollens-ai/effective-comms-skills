@@ -15,7 +15,9 @@ marked *unknown* (and how it resolves: assume X / ask the user / flag as a gap).
 3. **Knowledge model.** Six key questions about the audience: what they **need** / **don't need**
    / **want** / **don't want** to know, what they **already know**, and what you **might be falsely
    assuming** they know. The last question is highest-value: a failure of assumed context results in
-   "wait, what?" and repeated effort. Never skip it, even for a short output.
+   "wait, what?" and repeated effort. Never skip it, even for a short output. Watch for unshared
+   premises as well as missing facts: start from the question or framing this audience actually
+   holds, and bridge to yours rather than assuming they already buy it.
 
    **Language and jargon.** The communication must avoid context-specific terms (labels,
    abbreviations, coined phrases, tools, or domain jargon) that you don't have evidence the user is
@@ -26,7 +28,9 @@ marked *unknown* (and how it resolves: assume X / ask the user / flag as a gap).
    guarantee of knowledge. Highlight specific classes of terms (e.g. section headings and
    abbreviations) to avoid. A term that is unfamiliar to the user should be defined in the
    communication at its first use if it's helpful for communicating the objective; otherwise try
-   to avoid unfamiliar terms.
+   to avoid unfamiliar terms. Also watch for acronyms or terms that mean something else in this
+   audience's field (for example, "RAG" means retrieval-augmented generation to AI readers, not
+   red/amber/green).
 
    **Loaded or fuzzy words.** Watch for central words whose meaning depends on experience or
    context (such as "fast", "simple", "autonomous", or "safe"). Where this audience could easily
