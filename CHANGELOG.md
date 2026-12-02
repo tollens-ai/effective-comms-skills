@@ -2,24 +2,22 @@
 
 ## 0.6.0 — 2026-12-02
 
-- Add `C17` (*Precise word meanings, referents, and analogies*) under *In the reader's language* to
-  catch near-synonym, category, and grammatical-use slips, ungrounded load-bearing experiential
-  words where readers could project a different meaning, modifiers whose referent is unclear when
-  read, and hand-wavy metaphors or analogies whose mapped relationship does not hold.
-- Refine `C16` (*Direct statement*) and drafting guidance in `comms-prep` to cut decorative
-  figurative filler without discouraging metaphors or idioms that clarify the point.
+- Add `C17` (*Precise words, modifiers, and analogies*) under *In the reader's language*, plus
+  matching brief and drafting guidance in `comms-prep`, to catch near-synonyms that shift the
+  meaning, unclear modifiers, ungrounded loaded words, and analogies that do not hold up.
+- Refine `C16` (*Direct statement*) so metaphors and idioms are welcome when they make the point
+  clearer, while decorative filler is cut.
 - Clarify `C15` (*Every clause is necessary*) and `comms-prep` drafting guidance to cut empty
-  contrast clauses ("X, not Y") added only for cadence when removing the negation changes nothing
-  for the reader, while keeping contrasts whose negated side changes understanding or action (such
-  as clearing up a plausible misconception or stating an explicit exclusion).
-- Clarify working-state handling when no writable scratch space exists outside the returned
-  workspace (hold notes in context rather than writing working files into the deliverable
-  directory), and clarify that a first failed audience round should be revised and rerun rather
-  than stopping early on out-of-scope details.
-- Tighten phrasing, remove em dashes across the skill files, prompt brief authors to check for
-  applicable house-style bans (including a ban on em dashes), and clarify decision boundaries
-  across `effective-comms`, `comms-prep`, `comms-review`, and their reference files while
-  preserving the existing gates, checks, working-state boundaries, and escalation rules.
+  "X, not Y" contrasts added only for rhythm, while keeping contrasts whose negated side clears up
+  a real misunderstanding or states an explicit exclusion.
+- Remove em dashes across the skill files so they do not prime em-dash punctuation, and prompt
+  brief authors to check for house-style wording and punctuation rules (such as banning em dashes).
+- Fix working-state, routing, and review-loop edge cases: hold briefs and review notes in context
+  when no separate scratch space exists outside the returned workspace (and never put the brief in
+  the delivered message); keep the active review round count when refreshing a brief; do not stop
+  after a first failed audience round just because a reviewer asked for out-of-scope detail; keep
+  partial-delivery handoffs free of internal rubric IDs and verdict labels; and number required
+  checklists in `brief.md` and `audience-review.md`.
 
 ## 0.5.0 — 2026-09-14
 

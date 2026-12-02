@@ -1,105 +1,113 @@
 ---
 name: comms-prep
 description: >-
-  Prepare a communications brief defining objective, audience, knowledge model, and preserved
-  source meaning immediately before drafting human-facing findings, explanations, recommendations,
-  decision requests, or text intended for publication or reuse (e.g., READMEs, public PR messages,
-  tutorials, documentation, error messages, reports, or website copy). Finish underlying work first
-  (e.g., fix the bug before preparing the explanation). Generally reuse an adequate existing brief
-  while the conversation and objective stay the same; run retroactively when a draft exists without
-  an adequate brief.
+  Write yourself a brief about the communication's objective and audience in order to communicate
+  more successfully. Use immediately before drafting human-facing findings, explanations,
+  recommendations, decision requests, or text intended for publication or reuse. For example, use
+  before writing human-facing READMEs, PR messages in public repos, tutorials, documentation,
+  recommendations, error messages, reports, or website copy. If the communication will come at the
+  end of a piece of work, do the work first and invoke the skill later (for example, finish the
+  bug fix and then call comms-prep when you are about to explain what you did to the user). While the
+  conversation and objective remain the same, you can reuse the existing brief rather than invoke
+  the skill again to write a new one. Use retroactively when a draft exists without an adequate
+  brief.
 ---
 
 # Comms Prep: prepare before drafting
 
-A communication succeeds when it fits its audience, meets their needs, and achieves a clear
-objective. This brief defines the objective, audience and context, knowledge model, evidence
-sources and preserved source meaning, and (when needed) structure plan, guiding both drafting and
-any `/comms-review` that follows.
+A communication's success depends on its being appropriate for its audience, meeting their needs,
+and having a clear measure of success. This skill helps you prepare the information you need to
+succeed. When a full review is justified, run `/comms-review` once your draft is written; your brief
+supplies the objective, audience, context, evidence sources, and structure plan if appropriate. This
+is useful both when you are drafting and for independent review agents.
 
-**Be liberal with it: whenever you are writing for people, consider `/comms-prep`.**
+**Be liberal: any time you are writing something for people, think comms-prep.**
 
 ## 1. Decide whether to reuse or prepare
 
 **Adequacy.** A brief is adequate when its answers for objective, audience and context, knowledge
-model, source meaning, form factor and structure, and style conventions are accurate and complete
-for the communication.
+model, source content, form factor, and style conventions are accurate and complete for the
+communication.
 
-**Reuse.** Generally reuse an adequate brief while the conversation and objective stay the same,
-including across replies in a back-and-forth exchange. Amend it if something changes and it is no
-longer adequate.
+**Reuse.** While the conversation and objective remain the same, generally reuse an adequate
+existing brief. You can amend an existing brief if something has changed and it is no longer
+adequate. If the form is a back-and-forth communication, it is not necessary to prepare again for
+each reply.
 
-**Scale and quick path.** Scale the brief to the artifact. For a small artifact it may be four
-lines answered in seconds: who reads this and when · what you know that they don't · what they
-must understand · what would mislead them.
+**Scale.** Scale the brief to the artifact. For a small artifact it may be four lines answered in
+seconds: who reads this and when · what do you know that they don't · what must they understand ·
+what would mislead them.
 
-For a one-line acknowledgement or direct yes/no answer, write it directly; no gate is due. For a
-routine, low-stakes reply, answer those four questions directly, draft (or check the draft), and
-self-review for objective, reader understanding, and source meaning. Neither a written brief nor
-`/comms-review` is required on this path. A reply is low-stakes when a misunderstanding would be
-cheap to correct in the next exchange: the same test of objective, audience, and cost of failure
-used below to decide whether full review is justified. Shortness alone does not make a message
-low-stakes: a short message that reaches a wide audience, fixes a decision, or will be reused is
-not on this path. Continue below for substantive or consequential communications.
+For a routine, low-stakes one-line acknowledgement or direct yes/no answer, just write it; no prep
+or review is needed. For other routine, low-stakes replies, answer those questions directly, draft,
+and self-review for the objective, reader understanding, and source meaning. A written brief and
+`/comms-review` are not required on this path. A reply is low-stakes when a misunderstanding
+would be cheap to correct in the next exchange: the same test of objective, audience, and cost of
+failure that decides below whether a full review is justified. Shortness alone does not make a
+message low-stakes; a short message that reaches a wide audience, fixes a decision, or will be
+reused is not on this path. Continue below for substantive or consequential communications.
 
-**Authoring boundary.** Generally run this skill once the substance is worked out and immediately
-before drafting. If the requested work is itself writing, that boundary is the start of drafting.
-If underlying work must happen first, finish that work before preparing; foreseeing that a report
-will follow does not move the boundary to task start.
+**Authoring boundary.** Generally run this skill once you have finished working out the actual
+information you need to communicate and immediately before drafting the substantive communication.
+When the requested work is itself writing, that boundary is the start of drafting. When underlying
+work must happen first, stay with that work until those answers exist; the fact that a report will
+eventually follow does not move the boundary to task start.
 
-**Retroactive use.** If a draft already exists without an adequate brief, prepare the brief in
-section 2 below from the draft's intended purpose rather than copying assumptions from its text.
+**Retroactive use.** If a draft already exists with no adequate brief, prepare or refresh the brief
+from the draft's intended purpose rather than copying assumptions out of its text, then follow the
+review decision below.
 
-**Where it lives.** Keep the brief in scratch space outside the returned workspace, or in context
-if you have no external scratch space, available alongside the draft for `/comms-review`. Never
-write working note files into the workspace returned to the reader or include the brief in the
-delivered communication.
+**Where it lives.** Keep the brief available alongside the draft for `/comms-review`, while keeping
+it outside everything the reader will see. Put it in your own scratch space outside the workspace
+you will return, or hold it in context if no separate scratch space is available. Never put the
+brief in the returned workspace, in reader-facing files, or in the delivered message.
 
 ## 2. Write the communications brief
 
-Read [Write the communications brief](references/brief.md) when creating or materially amending a
-brief. It holds the six items to answer (objective, audience and context, knowledge model, source
-meaning to preserve, form factor and structure, style and conventions), the pointer to the
-structure plan for multi-section and long documents, and the pre-drafting check.
+Write a short brief. Read [Write the communications brief](references/brief.md) when creating or
+materially amending one: it holds the six lines to answer (objective, audience and context,
+knowledge model, source meaning to preserve, form factor, style and conventions), the structure plan
+for multi-section and long documents, and the check to run before drafting. Then decide on review:
 
-### Decide whether to run `/comms-review`
+### Add a reminder to call `/comms-review`
 
-Decide whether the communication justifies running `/comms-review` (content checks plus an
-independent audience-review loop) once drafted. Weigh the objective, audience, and cost of failure:
-a few review rounds usually cost less than repeated back-and-forth with a confused reader, and
-almost certainly cost less than misleading a wide audience.
+Decide whether the communication is substantive enough to justify running `/comms-review` once it
+is complete. `/comms-review` uses an audience-review loop to check that the communication meets its
+objective and avoids common failure modes. Judge whether that work is proportionate by considering
+the objective, audience, and cost of failure. In most circumstances, a few rounds of review cost
+less than repeated back-and-forth with a confused human. They almost certainly cost less than
+misleading a wide audience.
 
-Record the decision in the brief. If `/comms-review` is already active (from Phase 1 retroactive
-prep or a brief refresh after a second FAIL), record that review is underway and return to the
-calling phase with its round count intact rather than scheduling another review. Otherwise, if full
-review is justified, end the brief with a note instructing the drafting agent to invoke
-`/comms-review` when the draft is complete.
+If a full review is justified, add a note to the end of the brief instructing the drafting agent to
+invoke `/comms-review` when the draft is complete. If you are already inside an active
+`/comms-review`, note that review is underway and return to it with the updated brief, keeping the
+existing round count.
 
 ## 3. Unresolved questions
 
-If a question arises during prep that you cannot answer:
-
-- Ask the user when you can get a reply this turn.
-- Otherwise, note the gap in the brief and escalate if it materially affects communication quality.
-- When neither you nor the user knows (for example, information an absent author did not provide),
-  use your best judgement together and document the ambiguity.
-
-Never overstate certainty or invent facts. If part of the communication is not possible, say so
-plainly and deliver the unaffected remaining parts.
+If a question arises during comms prep and you don't know the answer, ask the user when you can
+get a reply this turn. Otherwise, note the issue in the brief, and use an appropriate escalation
+path if this significantly affects the quality of the communication. Even when you can ask,
+sometimes neither of you knows the answer (for example, some information the absent author hasn't
+provided). Use your best judgement together, and document ambiguity. Do not overstate your
+certainty or confidence level. Never make stuff up. If some particular part of the communication
+is not possible, say so, but deliver any unaffected or unrelated remaining parts.
 
 ## 4. Writing the communication
 
-Draft from the brief, following every style convention and skill it names. Say what you mean as
-plainly and precisely as serves the objective: choose words whose sense and grammatical use match
-what you mean, use established idioms only in their established sense, make clear what each
-modifier refers to as the reader reads it, and avoid mannered prose. Use metaphors or analogies
-only when they clarify the point for the reader and accurately map the relationship they rely on.
+Once you have a good communication brief, use it to go and write a good communication. Say what
+you mean, as simply as benefits your objective.
 
-Naming a feeling or value does not transmit it: when the experience behind a point matters to the
-objective, give concrete details the reader can recognise. Where a central loaded or experiential
-word (such as "quality" or "being in control") could otherwise be taken in a materially different
-sense by this reader, ground it in concrete experience, and where a plausible misunderstanding
-remains, state what you do **not** mean as well as what you mean. Use contrasts ("X, not Y") only
-when the negated side changes what the reader understands or does (for example, clearing up a
-plausible misconception or stating an explicit exclusion); cut decorative negations added only for
-cadence.
+Use words that actually mean what you intend and fit the sentence cleanly, rather than
+near-synonyms that blur or shift the point. Make sure modifiers clearly attach to the right thing.
+Metaphors and idioms are welcome when they genuinely help the reader grasp the idea, and analogies
+when the comparison actually holds; skip figurative filler that just dresses up a plain statement.
+
+When a central word carries personal or varied associations (such as "simple", "fast",
+"reliable", or "autonomous") and the reader could easily picture something different from what
+you mean, ground it in a concrete example or observable behavior. If a plausible misunderstanding
+still remains, say plainly what you do not mean. At the same time, cut empty "X, not Y" contrasts
+added only for rhythm; keep a contrast only when the negated side clears up a real
+misunderstanding or states an explicit exclusion.
+
+Follow the style conventions and skills the brief names.

@@ -8,8 +8,8 @@ than any others:
 - **Wrong reader or objective.** The text covers what the agent did and skips what the reader
   needs to understand or decide.
 - **The agent's private dialect and loose wording.** Coined labels, bare ticket numbers and paths,
-  process narration, task-shaped titles, decorative flourish, words that express the wrong
-  meaning, modifiers with unclear referents, and analogies that misstate a relationship.
+  process narration, task-shaped titles, decorative filler, words that subtly say the wrong thing,
+  and analogies that do not hold up.
 - **Falsehood.** Claims inferred from the plan or from memory instead of from the thing being
   described, and source meaning that drifts in a rewrite: a dropped ask, a reordered priority, a
   contradiction silently resolved.
@@ -28,7 +28,7 @@ already apply.
 |---|---|---|
 | `/comms-prep` | Immediately before drafting, once the substance is known | Uses a quick check for routine, low-stakes replies; otherwise writes a short brief: the objective, the audience and context, a knowledge model of what they know and what the agent may be falsely assuming, the source meaning that must be preserved, the form factor, and the style conventions that apply. |
 | `/comms-review` | When a draft is complete and the brief called for review | Checks the draft against the brief and a set of content checks, then puts it in front of a fresh reader who knows only what the real reader knows. |
-| `/effective-comms` | When you want the pack to choose | Decides whether preparation, review, or nothing is due, and does it. |
+| `/effective-comms` | When you want the pack to choose | Decides whether preparation, review, or neither is needed, and does it. |
 
 The brief and the review notes are working state. They stay with the agent and never appear in
 the delivered communication or the returned files.
@@ -48,7 +48,8 @@ conventions and skills that apply. A small artifact may
 need four lines answered in seconds. A document needs a page. The brief is reused across replies
 while the conversation and objective stay the same.
 
-The agent drafts from the brief, saying what it means plainly and precisely.
+The agent drafts from the brief, using clear, precise wording and concrete examples where words
+could be misread.
 
 The agent reads the whole delivery as the reader will see it, including titles,
 headings, and the chat message that accompanies a file, and fixes what it can see against these
@@ -57,9 +58,8 @@ checks:
 - *Trustworthy:* every claim about a source comes from inspecting that source now; uncertainty
   is stated where it limits a claim.
 - *In the reader's language:* names lead and coordinates support; terms are ones the reader can
-  use or are introduced in their words; phrasing is direct rather than decorative; words carry
-  their intended meanings, modifiers make clear what they refer to, and comparisons preserve the
-  relationships they invoke.
+  use or are introduced in their words; words mean what they say, modifiers attach cleanly,
+  analogies hold up, and plain language beats decorative filler.
 - *The right content:* self-standing, no rejected ideas, no process history, fit for the
   objective, opening with the main point and why it matters to the reader, every clause necessary.
 - *Shaped for consumption:* the next action is easy to find, each list holds one kind of thing,
