@@ -1,4 +1,4 @@
-# Phase 2 — Review against the rubric
+# Phase 2: Review against the rubric
 
 Run **every** check below. For each, look for concrete instances in the draft. If it has no
 applicable subject in the draft, or satisfying it would contradict the communication objective or
@@ -9,9 +9,13 @@ communication, apply the checks again. Note two things as you go: changes you ma
 you could not resolve.
 
 **Every part of the communication is under review.** Its title, subject line, headings, bylines,
-captions, annotations, link text, any metadata the reader sees, and the exact chat handoff that
-will accompany it are reviewed text, held to every check below exactly as the main body is. If the
-title is bad, the audience might not even read the rest.
+captions, diagrams, visuals, annotations, link text, any metadata the reader sees, and the exact
+chat handoff that will accompany it are held to every check below just as the main body is. If the
+title is bad, the audience might not even read the rest. Inspect any rendered diagrams or images
+directly and check that they match the prose's current claims and level of abstraction rather than
+showing stale or vague detail. When a delivery spans multiple files or includes attached examples,
+check them together so companion files do not contradict each other or quietly undercut a claim in
+the main piece.
 
 ### Source meaning
 
@@ -21,22 +25,23 @@ ask was dropped, a priority reordered, a distinction lost, a contradiction silen
 exclusion ignored, or the scope changed! *Redo this check after every substantive revision* to
 avoid errors creeping in.
 
-**Trustworthy** — *can the reader believe every claim?*
+**Trustworthy:** *can the reader believe every claim?*
 
 | # | Check | Catches |
 |---|---|---|
 | C14 | **True against the referent (the source being described).** Every factual claim about a source (what it is, contains, counts, says) comes from inspecting that source now, not from memory or plan. Anything the reader could falsify by opening a source is checked. | Counts that do not match; a PR described from its intent rather than its diff. |
 | C7 | **Uncertainty is legible.** Findings, assumptions, guesses, and open decisions are distinguished, and each sits where it limits a claim. | Uncertainty hidden, overstated, or piled at the end. |
 
-**In the reader's language** — *can they understand it without stopping?*
+**In the reader's language:** *can they understand it without stopping?*
 
 | # | Check | Catches |
 |---|---|---|
 | C1 | **Names before coordinates.** Every section, item, ticket, path, or ID is named in plain words before or beside its coordinate. | "Item 2 fails here.", "According to C-1A" |
-| C12 | **Use only terms the reader can use without friction; introduce the rest properly.** Every term is one we are confident the reader uses, or it is defined in their terms at first use. New terms that help are welcome once introduced. | A worker's jargon passed through as if shared; a term the reader must stop and decode. |
-| C16 | **Direct statement.** Metaphors are used selectively and only where they carry meaning the literal phrase cannot and help accomplish the objective. | "A dial worth turning" for "a parameter worth varying"; "earns its keep" for "still matters"; flourish that displays the writer and makes the reader work to recover the idea. |
+| C12 | **Use only terms the reader can use without friction; introduce the rest properly.** Every term is one we are confident the reader uses, or it is defined in their terms at first use. New terms that help are welcome once introduced. | A worker's jargon passed through as if shared; a term the reader must stop and decode; an acronym or term that means something else in the reader's field (such as "RAG" for red/amber/green to AI readers). |
+| C16 | **Direct statement.** Say things plainly. Metaphors and idioms are welcome when they make the point clearer for the reader, not as decorative filler that makes the reader work to recover a simple idea. | "A dial worth turning" for "a parameter worth varying"; decorative phrasing that shows off the writer instead of clarifying the point. |
+| C17 | **Precise words, modifiers, and analogies.** Words mean what you intend and fit the sentence cleanly. Modifiers clearly attach to the right thing. Central words that readers could picture differently (such as "fast", "simple", or "autonomous") are grounded in concrete examples or observable behavior, with a plain "not X" only if a plausible misunderstanding remains. Any metaphor or analogy makes a comparison that genuinely holds up on the point being made. | Near-synonyms or logical connectors that subtly say the wrong thing (for example, "refute" for "deny", or "except" where no exception exists); modifiers that attach to the wrong noun; ungrounded loaded words like "seamless" or "autonomous" left for the reader to guess; hand-wavy analogies that break down as soon as you think about them. |
 
-**The right content** — *is this what this reader needs — and nothing else?*
+**The right content:** *is this what this reader needs, and nothing else?*
 
 | # | Check | Catches |
 |---|---|---|
@@ -45,9 +50,9 @@ avoid errors creeping in.
 | C4 | **No process-history leakage.** Process history is absent unless it is important to the objective or audience. Provenance is stated as a fact about the thing ("verified against the repo"), not the author's activity. | Tool narration, retries, "I went and checked.", "This does not contain (irrelevant thing)" |
 | C5 | **Purpose/audience fit.** Content fits the objective and reader. | Stream of consciousness writing, text for the convenience of the author. |
 | C8 | **Why and bottom line up front.** The opening gives the main answer, finding, recommendation, or ask and why it matters to the reader, including in informational updates. Supporting explanation and evidence follow in the order the reader needs them, unless the audience or objective calls for another order. | Details before the point; relevance left for the reader to infer. |
-| C15 | **Every clause is necessary.** Brevity comes from cutting what does not change understanding or action. | The same point in intro, body, and summary. Sentences-for-decoration that are irrelevant to the objective. |
+| C15 | **Every clause is necessary.** Brevity comes from cutting what does not change understanding or action, including empty "X, not Y" contrasts and defensive justifications arguing against objections nobody raised. Keep a contrast or disclaimer only when it clears up a real misunderstanding or states an explicit exclusion. | The same point in intro, body, and summary; decorative sentences irrelevant to the objective; empty "X, not Y" filler or unprompted defences ("none doing another's work"); vacuous modifiers that state the obvious ("a good factory" when nobody wants a bad one). |
 
-**Shaped for consumption** — *does the form serve how they will actually read it?*
+**Shaped for consumption:** *does the form serve how they will actually read it?*
 
 | # | Check | Catches |
 |---|---|---|

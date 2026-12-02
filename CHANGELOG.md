@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.6.0 — 2026-12-02
+
+- Add `C17` (*Precise words, modifiers, and analogies*) under *In the reader's language*, plus
+  matching brief and drafting guidance in `comms-prep`, to catch near-synonyms and logical
+  connectors that shift the meaning, unclear modifiers, ungrounded loaded words, and analogies that
+  do not hold up.
+- Refine `C16` (*Direct statement*) so metaphors and idioms are welcome when they make the point
+  clearer, while decorative filler is cut.
+- Clarify `C15` (*Every clause is necessary*) and `comms-prep` drafting guidance to cut empty
+  "X, not Y" contrasts, defensive lines arguing against unraised objections, and vacuous modifiers,
+  keeping contrasts or disclaimers only when they clear up a real misunderstanding or state an
+  explicit exclusion.
+- Flag domain-collision acronyms (such as "RAG" to AI readers) and unshared starting premises in
+  `brief.md` and `C12`, and extend `content-checks.md`'s review scope to inspect rendered diagrams
+  and check companion files/examples together for contradictions.
+- Remove em dashes across the skill files so they do not prime em-dash punctuation, and prompt
+  brief authors to check for house-style wording and punctuation rules (such as banning em dashes).
+- Fix working-state, routing, and review-loop edge cases: hold briefs and review notes in context
+  when no separate scratch space exists outside the returned workspace (and never put the brief in
+  the delivered message); keep the active review round count when refreshing a brief; do not stop
+  after a first failed audience round just because a reviewer asked for out-of-scope detail; keep
+  partial-delivery handoffs free of internal rubric IDs and verdict labels; and number required
+  checklists in `brief.md` and `audience-review.md`.
+
 ## 0.5.0 — 2026-09-14
 
 - Group form factor, why and bottom line up front, and detailed structure under one brief item.

@@ -6,14 +6,14 @@ description: >-
   recommendations, decision requests, or text intended for publication or reuse. For example, use
   before writing human-facing READMEs, PR messages in public repos, tutorials, documentation,
   recommendations, error messages, reports, or website copy. If the communication will come at the
-  end of a piece of work, do the work first and invoke the skill later — for example, finish the
-  bug fix and then call comms-prep when you are about to explain what you did to the user. While the
+  end of a piece of work, do the work first and invoke the skill later (for example, finish the
+  bug fix and then call comms-prep when you are about to explain what you did to the user). While the
   conversation and objective remain the same, you can reuse the existing brief rather than invoke
   the skill again to write a new one. Use retroactively when a draft exists without an adequate
   brief.
 ---
 
-# Comms Prep — prepare before drafting
+# Comms Prep: prepare before drafting
 
 A communication's success depends on its being appropriate for its audience, meeting their needs,
 and having a clear measure of success. This skill helps you prepare the information you need to
@@ -38,13 +38,14 @@ each reply.
 seconds: who reads this and when · what do you know that they don't · what must they understand ·
 what would mislead them.
 
-For a routine, low-stakes reply, answer those questions directly, draft, and self-review for the
-objective, reader understanding, and source meaning. A written brief and `/comms-review` are not
-required on this path. A reply is low-stakes when a misunderstanding would be cheap to correct in
-the next exchange: the same test of objective, audience, and cost of failure that decides below
-whether a full review is justified. Shortness alone does not make a message low-stakes; a short
-message that reaches a wide audience, fixes a decision, or will be reused is not on this path.
-Continue below for substantive or consequential communications.
+For a routine, low-stakes one-line acknowledgement or direct yes/no answer, just write it; no prep
+or review is needed. For other routine, low-stakes replies, answer those questions directly, draft,
+and self-review for the objective, reader understanding, and source meaning. A written brief and
+`/comms-review` are not required on this path. A reply is low-stakes when a misunderstanding
+would be cheap to correct in the next exchange: the same test of objective, audience, and cost of
+failure that decides below whether a full review is justified. Shortness alone does not make a
+message low-stakes; a short message that reaches a wide audience, fixes a decision, or will be
+reused is not on this path. Continue below for substantive or consequential communications.
 
 **Authoring boundary.** Generally run this skill once you have finished working out the actual
 information you need to communicate and immediately before drafting the substantive communication.
@@ -52,15 +53,14 @@ When the requested work is itself writing, that boundary is the start of draftin
 work must happen first, stay with that work until those answers exist; the fact that a report will
 eventually follow does not move the boundary to task start.
 
-**Retroactive use.** If a draft already exists with no brief, prepare the brief from the draft's
-intended purpose rather than copying assumptions out of its text. Then make the brief and draft
-available to `/comms-review`.
+**Retroactive use.** If a draft already exists with no adequate brief, prepare or refresh the brief
+from the draft's intended purpose rather than copying assumptions out of its text, then follow the
+review decision below.
 
-**Where it lives.** The brief is an artifact, not a thought: keep it available with the draft for
-`/comms-review` reviewers, while keeping it outside the primary reader-facing communication. Keep
-it in your own scratch space, in context, or as a brief summary directly in chat if appropriate.
-Do not include the brief with the workspace or files for the audience; this would generally not
-be appropriate.
+**Where it lives.** Keep the brief available alongside the draft for `/comms-review`, while keeping
+it outside everything the reader will see. Put it in your own scratch space outside the workspace
+you will return, or hold it in context if no separate scratch space is available. Never put the
+brief in the returned workspace, in reader-facing files, or in the delivered message.
 
 ## 2. Write the communications brief
 
@@ -79,7 +79,9 @@ less than repeated back-and-forth with a confused human. They almost certainly c
 misleading a wide audience.
 
 If a full review is justified, add a note to the end of the brief instructing the drafting agent to
-invoke `/comms-review` when the draft is complete.
+invoke `/comms-review` when the draft is complete. If you are already inside an active
+`/comms-review`, note that review is underway and return to it with the updated brief, keeping the
+existing round count.
 
 ## 3. Unresolved questions
 
@@ -94,7 +96,18 @@ is not possible, say so, but deliver any unaffected or unrelated remaining parts
 ## 4. Writing the communication
 
 Once you have a good communication brief, use it to go and write a good communication. Say what
-you mean, as simply as benefits your objective. Avoid mannered prose and metaphor unless it carries
-key meaning that serves the objective and audience.
+you mean, as simply as benefits your objective.
+
+Use words that actually mean what you intend and fit the sentence cleanly, rather than
+near-synonyms that blur or shift the point. Make sure modifiers clearly attach to the right thing.
+Metaphors and idioms are welcome when they genuinely help the reader grasp the idea, and analogies
+when the comparison actually holds; skip figurative filler that just dresses up a plain statement.
+
+When a central word carries personal or varied associations (such as "simple", "fast",
+"reliable", or "autonomous") and the reader could easily picture something different from what
+you mean, ground it in a concrete example or observable behavior. If a plausible misunderstanding
+still remains, say plainly what you do not mean. At the same time, cut empty "X, not Y" contrasts
+and defensive lines arguing against objections nobody raised; keep a contrast or disclaimer only
+when it clears up a real misunderstanding or states an explicit exclusion.
 
 Follow the style conventions and skills the brief names.
